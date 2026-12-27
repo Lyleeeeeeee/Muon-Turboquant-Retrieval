@@ -45,4 +45,6 @@ Feng Lin and Po-Hsien Wu.
 
 This is a public project overview. The full implementation, experimental artifacts and source history remain private to respect [the course's code-sharing policy](https://dlsyscourse.org/project/). No homework solutions or implementation code are included here.
 
+**Full implementation:** [Private source repository (access restricted)](https://github.com/Lyleeeeeeee/needle-muon-turboquant) — source code is not publicly accessible.
+
 [Personal homepage](https://lyleeeeeeee.github.io/Feng-homepage/)
